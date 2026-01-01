@@ -1,0 +1,33 @@
+@import "tailwindcss";
+/* 
+body {
+  font-family: sans-serif;
+}
+
+.canvas {
+  padding: 20px;
+}
+
+.node {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px;
+}
+
+.children {
+  margin-left: 30px;
+}
+
+.menu button {
+  display: block;
+}
+*/
+
+@keyframes flow {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.animate-line {
+  animation: flow 1.5s linear infinite;
+}
