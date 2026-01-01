@@ -190,6 +190,4 @@ The UI uses Tailwind CSS for a clean, modern interface with:
 - Safari (latest)
 - Edge (latest)
 
-## License
 
-This project is created as a take-home assignment.
